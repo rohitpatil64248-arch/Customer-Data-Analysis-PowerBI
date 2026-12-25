@@ -1,0 +1,24 @@
+Customer Data Analysis Using Power BI          
+___________________________________________________________________.
+
+1.Project Objective
+To analyze customer purchasing behavior, sales performance, payment methods, age groups, product categories, and shopping mall revenue using Power BI 
+
+2.Tools And Technologies Used 
+•Power BI - Dashboard and Visualization
+•MySQL - Data storage and Querying
+•SQL - Data Extraction and Cleaning
+•DAX - Calculated Columns and Measures
+ 
+3.Key Project Insights
+•Total Customers : 99,457
+•Total Sales Revenue: ₹251.51 Million
+•Female Customers: 59.482
+•Highest Revenue Category: Clothing
+•Highest Revenue Shopping Mall: Mall of Istanbul
+•Highest Monthly revenue: January  
+
+4.Project Conclusion  
+This project helped analyse customer purchasing behavior and sales performance using Power BI.
+The dashboard provides useful insights into customer demographics, products categories, payment methods, monthly sales, and shopping mall revenue.
+These insights can help businesses make better decisions and improve sales performance.                                           
